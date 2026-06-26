@@ -1,0 +1,27 @@
+Create Database Shopping;
+Use Shopping
+Create Table Shop_details(
+Shop_code int Not null Primary Key,
+shop_name varchar(40) Not null,
+Product_name varchar(40) Not null, 
+product_price Deccimal (10,2) Check(Price >=1)
+);
+Desc Shop_details;
+
+Insert into Shop_details values
+(201,'Reliance','Rice',65.00),
+(202,'Supermarket','Sunflower oil',180.00),
+(203,'Spencers','Sugar',48.00)
+(204,'Dmart','Wheat flour',30.00)
+(205,'Palamudhircholai','Apple',200.00);
+
+Select * from Shop_details;
+
+Output
+Shop_code  Shop_name         Product_name   Product_price
+201        Reliance          Rice           65.00
+202        Superrmarket      Supermarket    180.00
+203        Spencers          Spencerrs      48.00
+204        Dmart             Wheat flour    30.00
+205        Palamudhircholai  Apple          200.00
+
